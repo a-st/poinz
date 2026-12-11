@@ -44,7 +44,7 @@
     "express-sslify": "1.2.0",
     "fastq": "1.20.1",
     "jsonwebtoken": "^9.0.3",
-    "mongodb": "7.3.0",
+    "mongodb": "7.10.0",
     "nanoid": "^5.1.16",
     "papaparse": "5.5.4",
     "posthog-node": "^5.38.1",
